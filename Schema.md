@@ -1,4 +1,4 @@
-# DB for Amazin 
+# Database for Amazin' 
 
 ## Table: users
 
@@ -14,6 +14,8 @@
 
 - Index on `username`, unique: true
 - Index on `email`, unique: true
+- Index on `session_token`, unique: true
+
 
 ## Table: products
 
@@ -56,3 +58,18 @@
 - `belongs_to :cart`
 - `belongs_to :product`
 
+### Reviews
+
+| Column Name   | Data Type   | Details                      |
+|---------------|-------------|------------------------------|
+| id            | bigint      | not null, primary key         |
+| user_id       | bigint      | not null, foreign key         |
+| product_id    | bigint      | not null, foreign key         |
+| rating        | integer     | not null                     |
+| comment       | text        |                              |
+| created_at    | datetime    | not null                     |
+| updated_at    | datetime    | not null                     |
+
+**Associations:**
+- `belongs_to :user`
+- `belongs_to :product`
