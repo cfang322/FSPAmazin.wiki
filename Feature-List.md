@@ -11,15 +11,13 @@ Amazin, an Amazon clone, is an e-commerce application that enables users to publ
 
 3. **Product Listings (1.5 days)**
    - Each product will have a description, price, and images.
-   - Users can add one or more products to their cart.
 
 4. **Shopping Cart (2 days)**
    - Users can add and remove products from their cart.
 
 5. **Reviews and Ratings (2 days)**
-   - Account holders will be able to leave reviews on past purchased products.
+   - Account holders will be able to leave reviews on products.
    - Users will be able to give a 5 out of 5-star rating.
-   - Other users will be able to like the review if they found it helpful in deciding whether or not to purchase a product.
 
 6. **Search Bar (1.5 days)**
    - Users will be able to sort through their products based on what they are looking for (price, bestselling, reviews).
