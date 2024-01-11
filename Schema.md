@@ -1,4 +1,4 @@
-# Database for Amazin' 
+# Database for Amazin 
 
 ## Table: users
 
@@ -28,26 +28,13 @@
 | created_at  | datetime  | not null                           |
 | updated_at  | datetime  | not null                           |
 
-## Table: carts
-
-| Column Name | Data Type | Details                           |
-|-------------|-----------|-----------------------------------|
-| id          | bigint    | not null, primary key              |
-| user_id     | bigint    | not null, indexed, foreign key     |
-| created_at  | datetime  | not null                           |
-| updated_at  | datetime  | not null                           |
-
-- Index on `user_id`
-- `belongs_to :user`
-
----
 
 ## Table: cart_items
 
 | Column Name | Data Type | Details                           |
 |-------------|-----------|-----------------------------------|
 | id          | bigint    | not null, primary key              |
-| cart_id     | bigint    | not null, indexed, foreign key     |
+| user_id     | bigint    | not null, indexed, foreign key     |
 | product_id  | bigint    | not null, indexed, foreign key     |
 | quantity    | integer   | not null                           |
 | created_at  | datetime  | not null                           |
@@ -55,7 +42,7 @@
 
 - Index on `cart_id`
 - Index on `product_id`
-- `belongs_to :cart`
+- `belongs_to :user`
 - `belongs_to :product`
 
 ### Reviews
