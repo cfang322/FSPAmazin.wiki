@@ -37,12 +37,6 @@
         description: "Premium quality item"
       }
     },
-    cart: {
-      2: {
-        id: 2,
-        userId: 4,
-      }
-    },
     cartItems: {
       2: {
         id: 2,
