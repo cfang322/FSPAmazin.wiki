@@ -40,7 +40,6 @@
     cartItems: {
       2: {
         id: 2,
-        cartId: 2,
         productId: 3,
         quantity: 2,
         userId: 99
